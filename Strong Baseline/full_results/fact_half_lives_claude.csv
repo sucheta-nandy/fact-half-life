@@ -1,0 +1,17 @@
+branch,fact_type,half_life
+A,causal,T7
+A,event,T9
+A,named_entity,T7
+A,numerical,T8
+A,relation,T7
+A,spatial,T7
+A,temporal,T8
+A,verbal,T7
+B,causal,>T10
+B,event,>T10
+B,named_entity,>T10
+B,numerical,>T10
+B,relation,>T10
+B,spatial,>T10
+B,temporal,>T10
+B,verbal,>T10
